@@ -1,0 +1,3 @@
+Kịch bản | x_A | x_D | x_C | P(bị chiếm) 200 vòng cuối | Gini | Nakamoto | %quyền lực phe C
+Không thưởng (r = 0) | 0.008 | 0.276 | 0.716 | 0.992 | 0.551 | 42.5 | 0.990
+Có thưởng (r = 2.0) | 0.986 | 0.012 | 0.002 | 0.003 | 0.516 | 64.2 | 0.002
